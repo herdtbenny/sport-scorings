@@ -2,7 +2,7 @@
 
 Live-Tabellen, Spieltage und Torjäger für Bundesliga, Premier League und mehr – direkt aus der OpenLigaDB.
 
-**Live:** [sport-scorings.websbybenny.de](https://sport-scorings.websbybenny.de) · Teil meines Portfolios: [bennyherdt.de](https://bennyherdt.de/#projects)
+**Live:** [sportscorings.bennyherdt.de](https://sportscorings.bennyherdt.de) · Teil meines Portfolios: [bennyherdt.de](https://bennyherdt.de/#projects)
 
 ## Funktionen
 
